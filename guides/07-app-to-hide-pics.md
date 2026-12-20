@@ -138,3 +138,8 @@ If you want an app to hide pics that also encrypts them, keeps them on your devi
 
 
 
+Google Play: https://play.google.com/store/apps/details?id=com.hypavault.app
+
+*Disclosure: This page is from the maker of HypaVault.*
+
+
